@@ -40,6 +40,10 @@ The system combines movie genres and keywords,
 converts them into TF-IDF vectors and calculates
 cosine similarity to recommend similar movies.
 
+## Streamlit Link
+
+https://movie-recommendation-system-madebydeepakkorangaa.streamlit.app/
+
 ## Dataset
 
 The initial version contains 40 manually tagged movies.
